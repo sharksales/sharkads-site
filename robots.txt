@@ -7,4 +7,4 @@ Allow: /
 User-agent: meta-externalagent
 Allow: /
 
-Sitemap: https://sharkads.marketing/sitemap.xml
+Sitemap: https://www.sharkads.marketing/sitemap.xml
